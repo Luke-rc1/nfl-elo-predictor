@@ -1,0 +1,10 @@
+# NFL Elo Predictor - Requirements
+# No external dependencies required!
+# Uses Python built-in libraries only:
+#   - urllib (for HTTP requests)
+#   - json (for data parsing)
+#   - time (for delays)
+#   - datetime (for date handling)
+#   - collections (for defaultdict)
+
+# Python 3.7+ required
